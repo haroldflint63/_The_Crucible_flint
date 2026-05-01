@@ -1,0 +1,6 @@
+FFmpeg-python
+opencv-python
+numpy
+PyVimeo
+openpyxl
+Pillow

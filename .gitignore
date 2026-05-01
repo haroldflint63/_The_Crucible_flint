@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Vimeo API credentials (sidecar) — never commit
+src/vimeo_credentials.py
+
+# macOS
+.DS_Store
+
+# Project 4 outputs
+out/shots/
+out/thumbs/
+project_db.json
+.snapshots/
